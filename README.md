@@ -9,9 +9,7 @@
 League of Legends ve Valorant'ta takım arkadaşı bul, turnuvaları takip et,<br>
 Minecraft sunucusunda aynı dünyada buluş.
 
-<a href="https://lobito.com.tr"><img src="https://img.shields.io/badge/site-lobito.com.tr-ff2fa0?style=flat-square" alt="Site: lobito.com.tr"></a> <img src="https://img.shields.io/badge/Minecraft-mc.lobito.com.tr-17131f?style=flat-square" alt="Minecraft sunucusu: mc.lobito.com.tr"> <img src="https://img.shields.io/badge/dil-Türkçe-17131f?style=flat-square" alt="Dil: Türkçe">
-
-**[Siteye git](https://lobito.com.tr)** · [Gizlilik metni](https://lobito.com.tr/gizlilik)
+**[lobito.com.tr](https://lobito.com.tr)**
 
 </div>
 
@@ -54,9 +52,9 @@ Rütbe, kazanma oranı, KDA, şampiyonlar ve oyun tarzı tek kartta. Role, rütb
 
 | Durum | Anlamı |
 |---|---|
-| **Şu anda maçta / Sırada** | Oyunun içinde ya da maç arıyor |
-| **Lobide** | Oyunu açık, çağırmak için doğru an |
-| **Çevrimdışı** | Oyunu kapalı |
+| 🔵 **Şu anda maçta / Sırada** | Oyunun içinde ya da maç arıyor |
+| 🟡 **Lobide** | Oyunu açık, çağırmak için doğru an |
+| 🔴 **Çevrimdışı** | Oyunu kapalı |
 
 ### Oyuncuyu yakından tanı
 Rütbeler Riot Games'ten gelir, LOBİTO kendi puanını uydurmaz. Koridorlar, en çok oynanan şampiyonlar, oyun modları ve son maçlar aynı sayfadadır.
