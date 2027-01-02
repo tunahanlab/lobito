@@ -2,20 +2,22 @@
 
 <div align="center">
 
-# LOBİTO
-
 ### Oyun arkadaşını bul, birlikte oyna
 
 League of Legends ve Valorant'ta takım arkadaşı bul, turnuvaları takip et,<br>
 Minecraft sunucusunda aynı dünyada buluş.
 
-**[lobito.com.tr](https://lobito.com.tr)**
-
 </div>
 
-LOBİTO, Türk oyuncuların buluştuğu web sitesidir. Kimin şu an oyunda olduğunu gösterir, sana uyan oyuncuyu bulmanı sağlar ve oyunlarını tek yerde toplar.
+<p align="center">
+  <a href="https://lobito.com.tr"><img src="gorseller/dugme/siteye-git.svg" height="38" alt="Siteye git"></a>&nbsp;
+  <a href="#league-of-legends"><img src="gorseller/dugme/league-of-legends.svg" height="38" alt="League of Legends"></a>&nbsp;
+  <a href="#valorant"><img src="gorseller/dugme/valorant.svg" height="38" alt="Valorant"></a>&nbsp;
+  <a href="#minecraft"><img src="gorseller/dugme/minecraft.svg" height="38" alt="Minecraft"></a>&nbsp;
+  <a href="#turnuva"><img src="gorseller/dugme/turnuva.svg" height="38" alt="Turnuva"></a>
+</p>
 
-**İçindekiler:** [Üç oyun, tek hesap](#üç-oyun-tek-hesap) · [League of Legends](#league-of-legends) · [Turnuva](#turnuva) · [Valorant](#valorant) · [Minecraft](#minecraft) · [Telefonda](#telefonda) · [Gizlilik](#gizlilik) · [Teknoloji](#teknoloji) · [Sık sorulanlar](#sık-sorulanlar)
+LOBİTO, Türk oyuncuların buluştuğu web sitesidir. Kimin şu an oyunda olduğunu gösterir, sana uyan oyuncuyu bulmanı sağlar ve oyunlarını tek yerde toplar.
 
 > Bu depo sitenin tanıtımıdır, kaynak kod burada yer almaz. Görsellerdeki oyuncular, takımlar ve sonuçlar uydurmadır.
 
