@@ -19,8 +19,6 @@ Minecraft sunucusunda aynı dünyada buluş.
 
 LOBİTO, Türk oyuncuların buluştuğu web sitesidir. Kimin şu an oyunda olduğunu gösterir, sana uyan oyuncuyu bulmanı sağlar ve oyunlarını tek yerde toplar.
 
-> Bu depo sitenin tanıtımıdır, kaynak kod burada yer almaz. Görsellerdeki oyuncular, takımlar ve sonuçlar uydurmadır.
-
 ---
 
 ## Üç oyun, tek hesap
