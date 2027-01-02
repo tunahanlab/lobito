@@ -25,10 +25,11 @@ LOBİTO, Türk oyuncuların buluştuğu web sitesidir. Kimin şu an oyunda oldu�
 
 ## Üç oyun, tek hesap
 
-| League of Legends | Valorant | Minecraft |
-|:---:|:---:|:---:|
-| [![League of Legends](gorseller/ana-lol.jpg)](gorseller/ana-lol.jpg) | [![Valorant](gorseller/ana-valorant.jpg)](gorseller/ana-valorant.jpg) | [![Minecraft](gorseller/ana-sayfa.jpg)](gorseller/ana-sayfa.jpg) |
-| Rolüne ve resmî rütbene göre | Rolüne ve ajanlarına göre | Klanını kur, toprağını al |
+<p align="center">
+  <a href="#league-of-legends"><img src="gorseller/kart/oyun-lol.webp" width="32%" alt="League of Legends: rolüne ve resmî rütbene göre"></a>
+  <a href="#valorant"><img src="gorseller/kart/oyun-valorant.webp" width="32%" alt="Valorant: rolüne ve ajanlarına göre"></a>
+  <a href="#minecraft"><img src="gorseller/kart/oyun-minecraft.webp" width="32%" alt="Minecraft: klanını kur, toprağını al"></a>
+</p>
 
 ### Üç adımda başla
 
@@ -52,18 +53,18 @@ Rütbe, kazanma oranı, KDA, şampiyonlar ve oyun tarzı tek kartta. Role, rütb
 
 [![Oyuncu kartları](gorseller/lol-kartlar.jpg)](gorseller/lol-kartlar.jpg)
 
-| Durum | Anlamı |
-|---|---|
-| 🔵 **Şu anda maçta / Sırada** | Oyunun içinde ya da maç arıyor |
-| 🟡 **Lobide** | Oyunu açık, çağırmak için doğru an |
-| 🔴 **Çevrimdışı** | Oyunu kapalı |
+<picture>
+  <source media="(max-width: 600px)" srcset="gorseller/kart/durum-telefon.webp">
+  <img src="gorseller/kart/durum.webp" width="100%" alt="Şu anda maçta ya da sırada: oyunun içinde ya da maç arıyor. Lobide: oyunu açık, çağırmak için doğru an. Çevrimdışı: oyunu kapalı.">
+</picture>
 
 ### Oyuncuyu yakından tanı
 Rütbeler Riot Games'ten gelir, LOBİTO kendi puanını uydurmaz. Koridorlar, en çok oynanan şampiyonlar, oyun modları ve son maçlar aynı sayfadadır.
 
-| Oyuncu profili | İstatistikler |
-|:---:|:---:|
-| [![Oyuncu profili](gorseller/lol-profil.jpg)](gorseller/lol-profil.jpg) | [![Oyuncu istatistikleri](gorseller/lol-istatistik.jpg)](gorseller/lol-istatistik.jpg) |
+<p align="center">
+  <a href="gorseller/lol-profil.jpg"><img src="gorseller/kart/profil.webp" width="49%" alt="Oyuncu profili"></a>
+  <a href="gorseller/lol-istatistik.jpg"><img src="gorseller/kart/istatistik.webp" width="49%" alt="Oyuncu istatistikleri"></a>
+</p>
 
 ---
 
@@ -73,9 +74,10 @@ Takımlar, geri sayım, fikstür ve sonuçlar tek sayfada. Fikstür turnuva baş
 
 [![Turnuva sayfası](gorseller/turnuva.jpg)](gorseller/turnuva.jpg)
 
-| Kürsü | Fikstür |
-|:---:|:---:|
-| [![Turnuva kürsüsü](gorseller/turnuva-podyum.jpg)](gorseller/turnuva-podyum.jpg) | [![Turnuva fikstürü](gorseller/turnuva-fikstur.jpg)](gorseller/turnuva-fikstur.jpg) |
+<p align="center">
+  <a href="gorseller/turnuva-podyum.jpg"><img src="gorseller/kart/kursu.webp" width="49%" alt="Turnuva kürsüsü"></a>
+  <a href="gorseller/turnuva-fikstur.jpg"><img src="gorseller/kart/fikstur.webp" width="49%" alt="Turnuva fikstürü"></a>
+</p>
 
 ---
 
@@ -109,16 +111,18 @@ Klanını kur, toprağını al, çarşını aç. Arazindeki her şey yabancılar
 
 [![Survival rehberi](gorseller/minecraft-survival.jpg)](gorseller/minecraft-survival.jpg)
 
-| Klan ve çarşı | Maden ve ev |
-|:---:|:---:|
-| [![Klan ve çarşı](gorseller/minecraft-klan.jpg)](gorseller/minecraft-klan.jpg) | [![Maden ve ev](gorseller/minecraft-kesif.jpg)](gorseller/minecraft-kesif.jpg) |
+<p align="center">
+  <a href="gorseller/minecraft-klan.jpg"><img src="gorseller/kart/klan.webp" width="49%" alt="Klan ve çarşı"></a>
+  <a href="gorseller/minecraft-kesif.jpg"><img src="gorseller/kart/maden.webp" width="49%" alt="Maden ve ev"></a>
+</p>
 
 ### Market
 Oyunda kazandığın coin'le rütbe ve kozmetik alırsın. Kozmetikler güç vermez, yalnızca görünüştür.
 
-| Öne çıkanlar | Rütbeler |
-|:---:|:---:|
-| [![Minecraft market](gorseller/minecraft-market.jpg)](gorseller/minecraft-market.jpg) | [![Minecraft rütbeleri](gorseller/minecraft-rutbeler.jpg)](gorseller/minecraft-rutbeler.jpg) |
+<p align="center">
+  <a href="gorseller/minecraft-market.jpg"><img src="gorseller/kart/market.webp" width="49%" alt="Market: öne çıkanlar"></a>
+  <a href="gorseller/minecraft-rutbeler.jpg"><img src="gorseller/kart/rutbeler.webp" width="49%" alt="Market: rütbeler"></a>
+</p>
 
 ### Komutlar
 Ne yapmak istediğini yaz, komutunu bul.
@@ -150,18 +154,16 @@ Aynı site, tek elle kullanılacak biçimde.
 - Hesabına iki aşamalı doğrulama ekleyebilirsin.
 - Hesabını istediğin an kendin silebilirsin.
 
-Ayrıntılar: [Gizlilik metni](https://lobito.com.tr/gizlilik)
+<p><a href="https://lobito.com.tr/gizlilik"><img src="gorseller/dugme/gizlilik-metni.svg" height="38" alt="Gizlilik metni"></a></p>
 
 ---
 
 ## Teknoloji
 
-| Bölüm | Kullanılan |
-|---|---|
-| Site | Next.js, React, TypeScript |
-| Veri | Prisma, SQLite |
-| Giriş | better-auth |
-| Oyun verisi | Riot Games API |
+<picture>
+  <source media="(max-width: 600px)" srcset="gorseller/kart/teknoloji-telefon.webp">
+  <img src="gorseller/kart/teknoloji.webp" width="100%" alt="Site: Next.js, React, TypeScript. Veri: Prisma, SQLite. Giriş: better-auth. Oyun verisi: Riot Games API.">
+</picture>
 
 ---
 
@@ -175,9 +177,9 @@ Sitedeki Destek sayfasından yaz.
 
 ---
 
-<div align="center">
+<p align="center"><a href="https://lobito.com.tr"><img src="gorseller/dugme/siteye-git.svg" height="38" alt="Siteye git"></a></p>
 
-**[Siteye git](https://lobito.com.tr)**
+<div align="center">
 
 <sub>LOBİTO, Riot Games ya da Mojang tarafından onaylanmamıştır ve bu şirketlerle bağlantılı değildir. League of Legends ve Valorant, Riot Games'in; Minecraft, Mojang'ın markasıdır. Oyun görselleri ilgili hak sahiplerine aittir.</sub>
 
